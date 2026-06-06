@@ -1,0 +1,8 @@
+digraph UML_Class_Diagram {
+	rankdir=TB
+	A [label="{ ClassA | - attribute1: int\l- attribute2: string\l | + method1()\l+ method2()\l}" shape=record]
+	B [label="{ ClassB | - attribute3: float\l | + method3()\l}" shape=record]
+	C [label="{ ClassC | - attribute4: bool\l | + method4()\l}" shape=record]
+	A -> B [label=inherits]
+	A -> C [label=uses]
+}
